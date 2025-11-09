@@ -1,0 +1,17 @@
+export const Colors = {
+  Primary: '#030A74',
+  Secondary: '#0F205F',
+  LightBlue: '#2E369C',
+  White: '#FFFFFF',
+  Red: '#FF0000',
+  KindOfGolden: '#fbbd59',
+  BottomSheetIndicator: '#DECBE1',
+  Gray: '#808080',
+  NextButtonGradient: ['#139AFD', '#436AF4'],
+  WhiteGradient: ['#FFFFFF', '#F8F8FF'],
+  GoogleButtonGradient: ['#4285F4', '#1669F2'],
+  GhostWhite: '#F8F8FF',
+  Black: '#000000',
+  headerThreeColor: '#8C8A93',
+  shiningBlue: '#139AFD',
+};

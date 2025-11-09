@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "199405911809",
+    "firebase_url": "https://akupdate3.firebaseio.com",
+    "project_id": "akupdate3",
+    "storage_bucket": "akupdate3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199405911809:android:7a03a3d23cea0669",
+        "android_client_info": {
+          "package_name": "com.akshaykhandade.akupdate3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199405911809-tpb3ucl2iqrjituaclcqg6mqf98l4tqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.akshaykhandade.akupdate3",
+            "certificate_hash": "88b78c9fb4211018ea09dd967eaaa687b825c731"
+          }
+        },
+        {
+          "client_id": "199405911809-3fjel92vvradpc7fbdvtfhsppb4nehj5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfHtXIt6JetNbuyx0np01HV6jF_VqnJso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199405911809-3fjel92vvradpc7fbdvtfhsppb4nehj5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199405911809:android:f9c66030114120fb192500",
+        "android_client_info": {
+          "package_name": "com.fountanemakerspace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199405911809-3fjel92vvradpc7fbdvtfhsppb4nehj5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfHtXIt6JetNbuyx0np01HV6jF_VqnJso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199405911809-3fjel92vvradpc7fbdvtfhsppb4nehj5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

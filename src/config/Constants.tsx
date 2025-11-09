@@ -1,0 +1,27 @@
+export const Constants = {
+  Continue: 'Continue',
+  sendOtp: 'Send OTP',
+  ClearAll:'Clear All',
+  ContinueWith: 'Continue with',
+  emailphonePlaceholder: "Login with Email/Phone & OTP",
+  Google: "Continue with Google",
+  byCreatingAccount: 'By creating account you are accepting the',
+  termAndConditions: 'Terms & Conditions',
+  and: ' and ',
+  privacyPolicy: 'Privacy Policy',
+  Fountane:'Fountane',
+  Home:'Home',
+  LogOut:'Log Out',
+  Makerspace:'Makerspace',
+  Email: ' Email',
+  EmailPhone:'Email/Phone',
+  EnterOTP:" Enter OTP",
+  EnterYourEmail: 'Enter Your Email / Phone',
+  Welcome:'Welcome',
+  Back:'Back',
+  PleaseEnterValidEmailOrPhone:'Please enter a valid email or phone number',
+  PleaseEnterValidOTP:'Please enter a valid OTP',
+  weHaveSentAnOtp:'We’ve sent an OTP ',
+  ResendOtpIn:'Resend OTP in'
+
+};
